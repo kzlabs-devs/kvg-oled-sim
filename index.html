@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>KVG OLED Simulator — Kaze Labs</title>
-<link rel="icon" type="image/svg+xml" href="./assets/kzlabs_logo.svg" />
+<link rel="icon" type="image/png" href="./assets/kzlabs_logo.png" />
 <style>
   :root {
     --bg: #09090B;
@@ -432,7 +432,7 @@
 <body>
   <header>
     <div class="brand">
-      <img src="./assets/kzlabs_logo.svg" alt="Kaze Labs" />
+      <img src="./assets/kzlabs_logo.png" alt="Kaze Labs" />
       <div>
         <h1>KVG OLED Simulator</h1>
         <span>Kaze Labs · 128×64 1-Bit Interactive Preview</span>
@@ -494,8 +494,8 @@
         <div class="field">
           <label for="preset">Vector Preset</label>
           <select id="preset">
-            <option value="kzlabs">Kaze Labs Mark</option>
             <option value="chip">STM32 LQFP Chip</option>
+            <option value="ecg">ECG Pulse Wave</option>
             <option value="heart">Bézier Heart</option>
             <option value="star">5-Point Star</option>
             <option value="text">Text: KAZE LABS</option>
@@ -554,8 +554,8 @@ const EXPRS = [
 ];
 
 const PRESETS = {
-  kzlabs: `<svg viewBox="0 0 128 128"><path d="M26,26 L48,26 L48,102 L26,102 Z"/><path d="M54,53 L74,53 L74,75 L54,75 Z"/><path d="M89,26 Q102,26 102,39 Q102,52 89,52 Q76,52 76,39 Q76,26 89,26 Z"/><path d="M89,33 Q95,33 95,39 Q95,45 89,45 Q83,45 83,39 Q83,33 89,33 Z"/><path d="M80,66 L90,66 Q102,66 102,78 L102,102 L80,102 Z"/></svg>`,
   chip: `<svg viewBox="0 0 90 70"><path d="M24,16 L66,16 L66,54 L24,54 Z M31,6 L31,15 M40,6 L40,15 M50,6 L50,15 M59,6 L59,15 M31,55 L31,64 M40,55 L40,64 M50,55 L50,64 M59,55 L59,64 M14,24 L23,24 M14,35 L23,35 M14,46 L23,46 M67,24 L76,24 M67,35 L76,35 M67,46 L76,46"/></svg>`,
+  ecg: `<svg viewBox="0 0 128 64"><path d="M4,36 L26,36 Q32,27 38,36 L47,36 L52,44 L59,10 L66,52 L72,36 L82,36 Q90,22 98,36 L124,36"/></svg>`,
   heart: `<svg viewBox="0 0 64 64"><path d="M32,54 C32,54 8,38 8,21 C8,12 16,7 24,10 C28,12 31,15 32,18 C33,15 36,12 40,10 C48,7 56,12 56,21 C56,38 32,54 32,54 Z"/></svg>`,
   star: `<svg viewBox="0 0 64 64"><path d="M32,4 L39,23 L59,23 L43,35 L49,55 L32,43 L15,55 L21,35 L5,23 L25,23 Z"/></svg>`,
   text: `<svg viewBox="0 0 116 24"><path d="M4,4 L4,18 M12,4 L4,12 M7,10 L12,18 M16,18 L21,4 L26,18 M18,13 L24,13 M30,4 L39,4 L30,18 L39,18 M51,4 L43,4 L43,18 L51,18 M43,11 L49,11 M62,4 L62,18 L70,18 M74,18 L79,4 L84,18 M76,13 L82,13 M88,18 L88,4 L95,4 L97,7 L95,11 L88,11 M95,11 L97,15 L95,18 L88,18 M111,6 L108,4 L103,4 L101,7 L103,10 L109,12 L111,15 L108,18 L103,18 L101,16"/></svg>`

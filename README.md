@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/kzlabs_logo.svg" alt="Kaze Labs — KVG OLED Simulator" width="60" height="60" />
+  <img src="./assets/kzlabs_logo.png" alt="Kaze Labs — KVG OLED Simulator" width="60" height="60" />
 </p>
 
 <h1 align="center">KVG OLED Simulator</h1>
@@ -36,7 +36,7 @@ A single consolidated, zero-dependency HTML/CSS/JS simulator styled as a **matte
    - Autonomous blinking, breathing, random gaze saccades, and optional **Follow Cursor** tracking with separated eye/pupil parallax.
 2. **KVG Vector Engine (128×64 1-Bit):**
    - Exact **Bresenham line rasterizer + Bézier subdivision** (`M`, `L`, `H`, `V`, `Q`, `C`, `S`, `Z`).
-   - Built-in presets (`Kaze Labs Mark`, `STM32 LQFP Chip`, `Bézier Heart`, `5-Point Star`, `KAZE LABS` text) + **custom `<svg>` input**.
+   - Built-in presets (`STM32 LQFP Chip`, `ECG Pulse Wave`, `Bézier Heart`, `5-Point Star`, `KAZE LABS` text) + **custom `<svg>` input**.
    - **7 real-time animation modes:** `Stroke Reveal + Breathe`, `Breathe + Tilt`, `Heartbeat / Pulse`, `Glitch / Matrix Band`, `3D Perspective Crawl`, `3D Horizontal Flip 360°`, and `Static`.
 
 ---
