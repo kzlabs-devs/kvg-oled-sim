@@ -17,13 +17,10 @@
 
 ## Screenshots
 
-<p align="center">
-  <img src="./docs/kvg_eyes.png" alt="Companion Eyes mode — ENIG Gold OLED phosphor" width="440" />
-  &nbsp;&nbsp;
-  <img src="./docs/kvg_vector.png" alt="KVG Vector Engine mode — STM32 LQFP chip" width="440" />
-</p>
-
-<sub><i>Left: Companion Eyes mode with 18 expressions, autonomous blinking/gaze, and separated eye/pupil parallax. Right: KVG Vector Engine rendering an STM32 LQFP vector path with real 1-bit Bresenham lines.</i></sub>
+| Companion Eyes Mode | KVG Vector Engine Mode |
+| :---: | :---: |
+| <img src="./docs/kvg_eyes.png" alt="Companion Eyes mode — ENIG Gold OLED phosphor" width="100%" /> | <img src="./docs/kvg_vector.png" alt="KVG Vector Engine mode — STM32 LQFP chip" width="100%" /> |
+| <sub>18 expressions, autonomous blinking/gaze, and separated eye/pupil parallax.</sub> | <sub>Real 1-bit Bresenham + Bézier rendering with custom SVG input.</sub> |
 
 ---
 
